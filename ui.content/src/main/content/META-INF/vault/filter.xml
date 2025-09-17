@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/tataaia-accessibility" mode="merge"/>
+    <filter root="/content/tataaia-accessibility" mode="merge"/>
+    <filter root="/content/dam/tataaia-accessibility" mode="merge"/>
+    <filter root="/content/experience-fragments/tataaia-accessibility" mode="merge"/>
+</workspaceFilter>
